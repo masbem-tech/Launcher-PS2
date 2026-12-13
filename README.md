@@ -1,5 +1,9 @@
 # PS2 Launcher Compiler (PCSX2) — Windows GUI
 
+<p align="center">
+  <img src="./preview.jpg" alt="PS2 Launcher Compiler GUI" width="700" />
+</p>
+
 Aplikasi Windows GUI standalone untuk membuat file launcher executable (`.exe`) yang menjalankan image **PlayStation 2** (`.iso`, `.chd`, `.cso`, `.gz`, `.bin`, `.img`, `.mdf`, `.nrg`, `.zso`) secara langsung melalui emulator **PCSX2** menggunakan path relatif.
 
 > **Catatan:** Repositori ini hanya berisi utilitas pembuat launcher (compiler GUI & skrip rebuild). Tidak ada file game, ISO, atau file BIOS konsol yang disertakan.
